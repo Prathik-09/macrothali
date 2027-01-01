@@ -4,8 +4,7 @@
 
 MacroThali is a full-stack **MERN + AI** fitness nutrition web app designed for Indian gym-goers who eat real home-cooked meals (dal, khichdi, roti, rice, sabzi, soya, paneer, eggs, chicken, fish & prawns) — without needing a login just to plan their diet.
 
-- **Live App (Frontend):** `https://YOUR-APP.vercel.app`
-- **Live API (Backend):** `https://macrothali.onrender.com/api/health`
+- **Live App :** `https://macrothali.vercel.app/`
 
 ---
 
